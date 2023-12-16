@@ -70,4 +70,4 @@ Pahami tujuan kami dengan jelih! Selain menafsirkan sebuah lagu yang dipublikasi
 [<img alt="Blog Song | Screenshot Mobile" title="Blog Song | Screenshot Mobile" width="32%" src="https://blogsong.github.io/screenshot/mobile_ss_011.png" />](https://blogsong.github.io/screenshot/mobile_ss_011.png)
 
 # Donasi
-[<img alt="Me Lenium | Donate" title="Me Lenium | Donate" width="30%" src="https://tulsapopkids.org/wp-content/uploads/2018/04/paypal-donate-button-high-quality-png.png" />](https://paypal.me/iyortml)
+[<img alt="Donate" title="Donate" width="30%" src="https://tulsapopkids.org/wp-content/uploads/2018/04/paypal-donate-button-high-quality-png.png" />](https://paypal.me/iyortml)
